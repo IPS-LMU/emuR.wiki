@@ -1,6 +1,6 @@
 ## Introduction
 
-This tutorial guides you through the steps necessary in creating a fully functional emuDB using WebMAUS Multiple and extracting and evaluating data from that DB using the emuR package. For this guide the only thing you will need is a number of audio files. For this demonstration we will be using these two files: ([msajc003.wav](https://raw.githubusercontent.com/IPS-LMU/emuR/master/inst/extdata/emu/DBs/ae/0000_ses/msajc003_bndl/msajc003.wav), [msajc010.wav](https://raw.githubusercontent.com/IPS-LMU/emuR/master/inst/extdata/emu/DBs/ae/0000_ses/msajc010_bndl/msajc010.wav)) from the `ae` demo database.
+This tutorial guides you through the steps necessary to creating a fully functional emuDB using WebMAUS Multiple and extracting and evaluating data from that DB using the emuR package. For this guide the only thing you will need is a number of audio files. For this demonstration we will be using these two files: ([msajc003.wav](https://raw.githubusercontent.com/IPS-LMU/emuR/master/inst/extdata/emu/DBs/ae/0000_ses/msajc003_bndl/msajc003.wav), [msajc010.wav](https://raw.githubusercontent.com/IPS-LMU/emuR/master/inst/extdata/emu/DBs/ae/0000_ses/msajc010_bndl/msajc010.wav)) from the `ae` demo database.
 
 ## Prerequisites
 
