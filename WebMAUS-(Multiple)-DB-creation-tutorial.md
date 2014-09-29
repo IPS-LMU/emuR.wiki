@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This tutorial guides you through the steps necessary in creating a fully functional emuDB using WebMAUS Multiple and extracting information from that DB using the emuR package. For this guide the only thing you will need is a number of audio files. For this demonstration we will be using these two files: ([msajc003.wav](https://raw.githubusercontent.com/IPS-LMU/emuR/master/inst/extdata/emu/DBs/ae/0000_ses/msajc003_bndl/msajc003.wav), [msajc010.wav](https://raw.githubusercontent.com/IPS-LMU/emuR/master/inst/extdata/emu/DBs/ae/0000_ses/msajc010_bndl/msajc010.wav)) from the ae demo database.
+This tutorial guides you through the steps necessary in creating a fully functional emuDB using WebMAUS Multiple and extracting and evaluating data from that DB using the emuR package. For this guide the only thing you will need is a number of audio files. For this demonstration we will be using these two files: ([msajc003.wav](https://raw.githubusercontent.com/IPS-LMU/emuR/master/inst/extdata/emu/DBs/ae/0000_ses/msajc003_bndl/msajc003.wav), [msajc010.wav](https://raw.githubusercontent.com/IPS-LMU/emuR/master/inst/extdata/emu/DBs/ae/0000_ses/msajc010_bndl/msajc010.wav)) from the ae demo database.
 
 ## Prerequisites
 
@@ -26,7 +26,16 @@ It is futile to offer any further resistance.
 
 ## Creating a legacy emuDB using WebMAUS
 
-Navigate to [this URL](http://clarin.phonetik.uni-muenchen.de/BASWebServices/#/services/WebMAUSMultiple) and drag & drop the files (`msajc003.wav`, `msajc010.wav`, `msajc003.txt`, `msajc010.txt`)
+navigate to [this URL](http://clarin.phonetik.uni-muenchen.de/BASWebServices/#/services/WebMAUSMultiple)
+
+1. drag & drop the files (`msajc003.wav`, `msajc010.wav`, `msajc003.txt`, `msajc010.txt`) onto the drag & drop area
+2. change the language option to `Australian Engl. (aus)`
+3. change the output format option to `EMU`
+4. change the Outipa option to `true`
+5. click the run button
+
+After WebMAUS is finished download and extract the ZIP-File
+
 
 
 
