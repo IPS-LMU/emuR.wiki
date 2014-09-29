@@ -26,16 +26,18 @@ It is futile to offer any further resistance.
 
 ## Creating a legacy emuDB using WebMAUS
 
-navigate to [this URL](http://clarin.phonetik.uni-muenchen.de/BASWebServices/#/services/WebMAUSMultiple)
+Navigate to [this URL](http://clarin.phonetik.uni-muenchen.de/BASWebServices/#/services/WebMAUSMultiple) then:
 
 1. drag & drop the files (`msajc003.wav`, `msajc010.wav`, `msajc003.txt`, `msajc010.txt`) onto the drag & drop area
 2. change the language option to `Australian Engl. (aus)`
 3. change the output format option to `EMU`
 4. change the Outipa option to `true`
-5. click the run button
+5. click the Run Corpus button to process the files
+
+(see corresponding numbers in image below)
 
 After WebMAUS is finished download and extract the ZIP-File
 
+![WebMAUSMulitpleOpts.png not found](http://www.phonetik.uni-muenchen.de/~raphael/GitHubWikiPics/WebMAUSMulitpleOpts.png)
 
-
-
+## 
