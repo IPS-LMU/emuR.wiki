@@ -57,7 +57,7 @@ path wav /path/to/result-?-?-?-?-?-?/
 # load emuR
 library('emuR')
 # convert DB and save new DB to desktop
-convert.legacyEmuDB.to.emuDB("/path/to/result-?-?-?-?-?-?/miniae.tpl", "~/Desktop/")
+convert_legacyEmuDB_to_emuDB("/path/to/result-?-?-?-?-?-?/miniae.tpl", "~/Desktop/")
 ```
 
 ## Load newly created emuDB and calculate and spectral moments of _s_ occurrences  
@@ -70,7 +70,7 @@ miniae.emu = load.emuDB("~/Desktop/miniae/")
 seglist = query(miniae.emu, "phonetic=s", resultType = "emusegs")
 
 # get trackdata object with DFT spectra (these are calculated on the fly using the wrassp function 'dftSpectrum')
-sib.tr = get.trackdata(miniae.emu, seglist, ssffTrackName="dft", onTheFlyFunctionName='dftSpectrum')
+sib.tr = get_trackdata(miniae.emu, seglist, ssffTrackName="dft", onTheFlyFunctionName='dftSpectrum')
 
 # reduce full spectrum (0-11025Hz) to sensible area 1000-10000Hz
 sib2.tr = sib.tr[,1000:10000]
