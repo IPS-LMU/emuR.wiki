@@ -64,7 +64,7 @@ convert_legacyEmuDB_to_emuDB("/path/to/result-?-?-?-?-?-?/miniae.tpl", "~/Deskto
 
 ```R
 # load new emuDB
-miniae.emu = load.emuDB("~/Desktop/miniae/") 
+miniae.emu = load_emuDB("~/Desktop/miniae/") 
 
 # query emuDB for all phonetic=s segments
 seglist = query(miniae.emu, "phonetic=s", resultType = "emusegs")
